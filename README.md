@@ -9,7 +9,7 @@ Part of the [bare-swift](https://github.com/bare-swift) ecosystem.
 Add to your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/bare-swift/swift-link-header.git", from: "0.1.0")
+.package(url: "https://github.com/bare-swift/swift-link-header.git", from: "1.0.0")
 ```
 
 Then depend on the `LinkHeader` product:
@@ -47,7 +47,7 @@ let out = LinkHeader.serialize([
 - Token, quoted-string (with backslash escapes), and RFC 8187 extended values
 - Convenience accessors for `rel` and `title` (extended-form preferred)
 
-Out of scope for v0.1:
+Out of scope:
 
 - URI resolution against a base — feed already-resolved targets in, or use swift-uri
 - Link relation type registry validation

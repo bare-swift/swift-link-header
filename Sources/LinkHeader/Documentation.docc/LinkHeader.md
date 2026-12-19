@@ -24,8 +24,8 @@ RFC 8187 extended values are decoded with their declared charset (UTF-8 in
 practice). The convenience `Link.title` prefers the extended form when both
 `title` and `title*` are present, matching RFC 8288 § 3.4.1.
 
-URI resolution and link-relation registry validation are out of scope for
-v0.1 — feed already-resolved target URIs in, or use swift-uri.
+URI resolution and link-relation registry validation are out of scope:
+feed already-resolved target URIs in, or use swift-uri.
 
 ## Topics
 

@@ -3,6 +3,9 @@
 
 extension LinkHeader {
     /// Errors raised by ``LinkHeader/parse(_:)``.
+    ///
+    /// This enum is not frozen: a later minor release may add cases. Include a
+    /// `default:` case when you `switch` over it.
     public enum Error: Swift.Error, Equatable, Sendable {
         /// The header value did not match the RFC 8288 grammar.
         case malformedHeader(String)
